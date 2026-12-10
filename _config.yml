@@ -1,0 +1,9 @@
+# GitHub Pages site for app privacy policies and support pages.
+# Each app has its own folder (safeCove/) and URLs (/safecove/privacy/, /safecove/support/).
+# Publish: repo Settings → Pages → Deploy from a branch → main, / (root).
+title: SafeCove
+description: An encrypted vault for your IDs and documents, on your iPhone.
+theme: minima
+header_pages:
+  - safeCove/privacy.md
+  - safeCove/support.md
